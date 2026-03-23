@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PeakForm Performance Supplements</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">PeakForm</div>
+
+<ul class="nav-links">
+<li><a href="#products">Products</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#reviews">Reviews</a></li>
+</ul>
+
+<div class="cart" onclick="toggleCart()">
+🛒 <span id="cart-count">0</span>
+</div>
+
+</nav>
+
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>Elite Supplements for Serious Athletes</h1>
+
+<p>Maximize strength, recovery, and performance with science-backed formulas.</p>
+
+<a href="#products" class="btn-primary">Shop Supplements</a>
+
+</div>
+
+</header>
+
+
+<section id="benefits" class="benefits">
+
+<div class="benefit">
+<h3>Strength</h3>
+<p>Explosive performance support.</p>
+</div>
+
+<div class="benefit">
+<h3>Recovery</h3>
+<p>Repair muscle faster.</p>
+</div>
+
+<div class="benefit">
+<h3>Endurance</h3>
+<p>Train longer and harder.</p>
+</div>
+
+</section>
+
+
+<section id="products" class="products">
+
+<h2 class="section-title">Our Supplements</h2>
+
+<div class="product-grid">
+
+<div class="product">
+
+<img src="creatine.jpeg" alt="Creatine Monohydrate">
+
+<h3>Creatine Monohydrate</h3>
+
+<p>Increase strength and power.</p>
+
+<span class="price">$29.99</span>
+
+<button onclick="addToCart('Creatine',29.99)">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="colostrum.jpeg" alt="Colostrum Supplement">
+
+<h3>Colostrum</h3>
+
+<p>Recovery and immune support.</p>
+
+<span class="price">$39.99</span>
+
+<button onclick="addToCart('Colostrum',39.99)">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="collagen.jpeg" alt="Collagen Supplement">
+
+<h3>Grass Fed Collagen</h3>
+
+<p>Joint and ligament support.</p>
+
+<span class="price">$34.99</span>
+
+<button onclick="addToCart('Collagen',34.99)">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="protein powder.jpeg" alt="Protein Powder">
+
+<h3>Protein Powder</h3>
+
+<p>Fast absorbing muscle building protein.</p>
+
+<span class="price">$44.99</span>
+
+<button onclick="addToCart('Protein Powder',44.99)">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="pre-workout.jpeg" alt="Pre Workout Supplement">
+
+<h3>Pre Workout</h3>
+
+<p>Boost focus and energy.</p>
+
+<span class="price">$37.99</span>
+
+<button onclick="addToCart('Pre Workout',37.99)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<section id="reviews" class="testimonials">
+
+<h2>Trusted by Competitive Athletes</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+
+<p>"I added 25 lbs to my squat in 5 weeks using the Creatine and Pre Workout stack. Strength and endurance went through the roof."</p>
+
+<h4>Marcus Rivera</h4>
+
+<span>CrossFit Athlete</span>
+
+<div class="stars">★★★★★</div>
+
+</div>
+
+<div class="testimonial">
+
+<p>"Recovery used to take me days after heavy training. The Colostrum and Collagen combo cut my soreness dramatically."</p>
+
+<h4>Danielle Brooks</h4>
+
+<span>Professional MMA Fighter</span>
+
+<div class="stars">★★★★★</div>
+
+</div>
+
+<div class="testimonial">
+
+<p>"The protein powder mixes perfectly and keeps me fueled during long training blocks. Easily the best supplement stack I've used."</p>
+
+<h4>Tyler Jensen</h4>
+
+<span>Competitive Powerlifter</span>
+
+<div class="stars">★★★★★</div>
+
+</div>
+
+<div class="testimonial">
+
+<p>"My endurance improved noticeably during marathon prep. The supplements helped me train harder without burning out."</p>
+
+<h4>Alex Chen</h4>
+
+<span>Marathon Runner</span>
+
+<div class="stars">★★★★★</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div id="cartDrawer" class="cart-drawer">
+
+<h2>Your Cart</h2>
+
+<ul id="cart-items"></ul>
+
+<h3>Total: $<span id="cart-total">0.00</span></h3>
+
+<button class="btn-primary" onclick="checkout()">
+Checkout
+</button>
+
+</div>
+
+
+<footer>
+
+<p>© 2026 PeakForm Nutrition</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
